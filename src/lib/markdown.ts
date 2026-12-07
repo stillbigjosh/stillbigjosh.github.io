@@ -82,7 +82,11 @@ function rewriteSrc(src: string): string {
 export function rewriteLinks(html: string): string {
   return html
     .replace(/href="([^"]*)"/g, (_match, href: string) => `href="${rewriteHref(href)}"`)
-    .replace(/src="([^"]*)"/g, (_match, src: string) => `src="${rewriteSrc(src)}"`);
+    .replace(/src="([^"]*)"/g, (_match, src: string) => `src="${rewriteSrc(src)}"`)
+    .replace(
+      /<img\b(?![^>]*\bloading=)/g,
+      '<img loading="lazy" decoding="async"',
+    );
 }
 
 /** Normalise a `Label|URL` toc_extra value so its URL uses a clean path. */
