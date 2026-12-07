@@ -100,14 +100,6 @@
       radial-gradient(ellipse 60% 50% at 80% 30%, rgba(254,128,25,0.09) 0%, transparent 70%);
     pointer-events: none;
   }
-  .hero-wrap canvas {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    pointer-events: none;
-    opacity: 0.5;
-  }
 
   /* ── Hero ─────────────────────────────────────────────────────── */
   .series-hero {
