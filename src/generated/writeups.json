@@ -1,0 +1,119 @@
+[
+  {
+    "slug": "adaptix-beacon-mods",
+    "file": "writeups/adaptix-beacon-mods.md",
+    "title": "Hardening Adaptix C2 - Beacon Source Modifications",
+    "kicker": "Red Team . C2 Infrastructure . OPSEC",
+    "tags": "Adaptix C2 . OPSEC . Red Team . Static Evasion . Source Modification",
+    "lead": "Modifying the Adaptix C2 beacon agent source code to remove static detection signatures from the compiled payload. Finding what gets flagged, tracing it back to the source, and making targeted edits to change the compiled output without breaking functionality.",
+    "toc_extra": ""
+  },
+  {
+    "slug": "adaptix-cipher-mods",
+    "file": "writeups/adaptix-cipher-mods.md",
+    "title": "Custom Cipher, Hash Seed, and Structural Changes",
+    "kicker": "Red Team . Static Evasion . Source Modification",
+    "tags": "Adaptix C2 . OPSEC . Red Team . Static Evasion . Custom Cipher",
+    "lead": "Replace RC4 with a custom cipher, change the hash seed, reorder functions, add junk code, and strip exception metadata. Change what the compiled beacon looks like without changing what it does.",
+    "toc_extra": ""
+  },
+  {
+    "slug": "adaptix-graph-c2",
+    "file": "writeups/adaptix-graph-c2.md",
+    "title": "Hardening Adaptix C2 - Cloud Dead-Drop with Azure Blob Storage",
+    "kicker": "Red Team . C2 Infrastructure . OPSEC",
+    "tags": "Adaptix C2 . OPSEC . Red Team . Cloud C2 . Azure . Dead Drop",
+    "lead": "Removing the direct link between beacon and server by routing all C2 traffic through Azure Blob Storage as a dead-drop relay. The beacon and listener never talk to each other. All traffic is outbound HTTPS to Microsoft cloud endpoints. No public IP, no inbound ports, no infrastructure to fingerprint.",
+    "toc_extra": ""
+  },
+  {
+    "slug": "adaptix-hardening",
+    "file": "writeups/adaptix-hardening.md",
+    "title": "Hardening Adaptix C2 - Reducing Infrastructure and Agent Fingerprints",
+    "kicker": "Red Team . C2 Infrastructure . OPSEC",
+    "tags": "Adaptix C2 . OPSEC . Red Team . Infrastructure Hardening",
+    "lead": "A practical walkthrough of hardening an Adaptix C2 deployment: replacing default signatures to reduce the fingerprint surface that threat intel and blue teams use to identify red team infrastructure.",
+    "toc_extra": ""
+  },
+  {
+    "slug": "adaptix-setup",
+    "file": "writeups/adaptix-setup.md",
+    "title": "Adaptix C2 Setup - Deploying a Teamserver on Ludus",
+    "kicker": "Red Team . C2 Infrastructure . Lab Build",
+    "tags": "Adaptix C2 . Ludus . Proxmox . Red Team",
+    "lead": "A step-by-step guide to deploying an Adaptix C2 teamserver on a Ludus cyber range: building the server in an unprivileged LXC container, compiling the operator client and Extension-Kit BOFs on a Windows VM, and connecting everything over a private VLAN.",
+    "toc_extra": ""
+  },
+  {
+    "slug": "bof-vs-vm",
+    "file": "writeups/bof-vs-vm.md",
+    "title": "BOF vs VM Script Execution: What Memory Scanners Actually See",
+    "kicker": "Evasion Engineering . Runtime . Memory Forensics",
+    "tags": "Evasion Engineering . C2 Development . Memory Forensics . BOF . VM Execution",
+    "lead": "BOFs and VM scripts both run post-exploitation tasks inside the agent process. They solve the same problem but leave different footprints in memory. This post breaks down what each execution model actually does at the memory level and which one survives inspection.",
+    "toc_extra": ""
+  },
+  {
+    "slug": "detection-scenarios",
+    "file": "writeups/detection-scenarios.md",
+    "title": "Detection scenarios for Active Directory",
+    "kicker": "Purple Team · Active Directory · Elastic",
+    "tags": "Purple Team · Active Directory · Elastic SIEM/EDR · GOAD",
+    "lead": "Turn AD attack techniques into structured detection practice. Learn what defenders see. Learn to operate against a monitored environment.",
+    "toc_extra": "Part 3 - Red Team vs Pentest: AD Attack Workflow|/writeup/red-team-workflow/"
+  },
+  {
+    "slug": "goad-writeup",
+    "file": "writeups/goad-writeup.md",
+    "title": "Building a Game Of Active Directory Cyber range with Elastic stack on Ludus v2",
+    "kicker": "Homelab · Cyber Range · Active Directory",
+    "tags": "Ludus v2 · GOAD-Light · Elastic Security",
+    "lead": "A walkthrough of standing up a working cyber range on a single home Proxmox box: a forest Active Directory attack lab (GOAD-Light) with a full Elastic Security stack, all deployed through Ludus v2.",
+    "toc_extra": "Part 2 - Purple Team Lab: Detection scenarios for Active Directory with Elastic SIEM/EDR stack|/writeup/detection-scenarios/"
+  },
+  {
+    "slug": "hazybeacon-emulation",
+    "file": "writeups/hazybeacon-emulation.md",
+    "title": "Adversary Emulation of a state-backed APT (CL-STA-1020) with Serverless Functions",
+    "kicker": "Evasion Engineering . Adversary Emulation . Serverless Infrastructure",
+    "tags": "Evasion Engineering . APT Emulation . Serverless . AWS Lambda . CloudFront",
+    "lead": "Full adversary emulation of HazyBeacon (CL-STA-1020), a state-backed campaign that runs its entire command-and-control on serverless cloud functions. Every TTP is grounded in published threat intelligence and replicated in a Windows AD lab.",
+    "toc_extra": ""
+  },
+  {
+    "slug": "kube-reaper-breakout",
+    "file": "writeups/kube-reaper-breakout.md",
+    "title": "From Developer Pod to Cluster Admin using Kube-Reaper",
+    "kicker": "Kubernetes . RBAC Attack Paths . Privilege Escalation",
+    "tags": "Kubernetes . kube-reaper . RBAC . Pentesting",
+    "lead": "Using kube-reaper to map RBAC attack paths in a Kubernetes cluster, then manually validating every finding: privileged pod breakout, credential theft, identity pivoting, and unconventional permission abuse.",
+    "toc_extra": ""
+  },
+  {
+    "slug": "kube-reaper-owasp",
+    "file": "writeups/kube-reaper-owasp.md",
+    "title": "OWASP Kubernetes Top 10 Audit with Kube-Reaper",
+    "kicker": "Kubernetes . OWASP Top 10 . RBAC Audit",
+    "tags": "Kubernetes . kube-reaper . OWASP . RBAC . Pentesting",
+    "lead": "Using kube-reaper to detect OWASP Kubernetes Top 10 issues in a live cluster, then manually validating every finding: overly permissive RBAC, insecure workloads, missing policy enforcement, and secrets management failures.",
+    "toc_extra": ""
+  },
+  {
+    "slug": "loader-evasion",
+    "file": "writeups/loader-evasion.md",
+    "title": "Loader Evasion: Let the OS Do the Dirty Work",
+    "kicker": "Evasion Engineering . Custom . Static Evasion",
+    "tags": "Evasion Engineering . Development . AV Bypass . Static Analysis",
+    "lead": "How I made a Beacon loader invisible to static analysis by removing all decryption code from the binary and delegating cryptographic operations to Windows itself.",
+    "toc_extra": ""
+  },
+  {
+    "slug": "red-team-workflow",
+    "file": "writeups/red-team-workflow.md",
+    "title": "Red Team vs Pentest: Active Directory Attack Workflow",
+    "kicker": "Red Team · Active Directory · C2",
+    "tags": "Red Team · Adaptix C2 · Active Directory · Elastic SIEM/EDR",
+    "lead": "A side-by-side comparison of pentest and C2-based red team approaches to the same Active Directory attack chain. Each technique is mapped with the pentest command, the Adaptix C2 equivalent, the OPSEC difference, and what Elastic detects (or misses). The techniques and detection logic apply to any Active Directory environment. GOAD-Light is used as the lab, not the focus.",
+    "toc_extra": ""
+  }
+]
