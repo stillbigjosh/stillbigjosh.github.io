@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Writeup - stillbigjosh</title>
+<link rel="canonical" href="https://stillbigjosh.com/">
+<script>
+(function () {
+  var file = new URLSearchParams(window.location.search).get('file') || '';
+  var match = file.match(/writeups\/(?:.*\/)?([^/]+)\.md/);
+  window.location.replace(match ? '/writeup/' + match[1] + '/' : '/');
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=/"></noscript>
+</head>
+<body></body>
+</html>

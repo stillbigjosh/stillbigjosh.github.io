@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="stillbigjosh writeup">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="stillbigjosh">
+<meta property="og:title" content="Writeup - stillbigjosh">
+<meta property="og:description" content="">
+<meta property="og:url" content="">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Writeup - stillbigjosh">
+<meta name="twitter:description" content="">
+<title>Writeup - stillbigjosh</title>
+<link rel="icon" type="image/svg+xml" href="/image/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ── Navigation ─────────────────────────────────────────────── -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">stillbigjosh<span class="dot">_</span></a>
+      <a href="/" class="nav-back">&larr; back to projects</a>
+    </div>
+  </nav>
+
+  <!-- ── Layout: sidebar + main ─────────────────────────────────── -->
+  <div class="layout">
+
+    <!-- ── Sidebar navigator ──────────────────────────────────────── -->
+    <aside class="sidebar">
+      <p class="sidebar-label">Writeups</p>
+      <ul class="sidebar-nav" id="sidebar-nav"><!-- SIDEBAR_START --><!-- SIDEBAR_END --></ul>
+      <hr class="sidebar-divider">
+      <a href="/" class="sidebar-home">&larr; stillbigjosh.com</a>
+    </aside>
+
+    <!-- ── Main article ───────────────────────────────────────────── -->
+    <div class="main">
+      <header class="article-hero" id="hero">
+        <p class="kicker" id="kicker"><!-- KICKER_START --><!-- KICKER_END --></p>
+        <h1 class="article-title" id="title"><!-- TITLE_START --><!-- TITLE_END --></h1>
+        <div class="article-meta" id="meta"><!-- META_START --><!-- META_END --></div>
+        <p class="lead" id="lead"><!-- LEAD_START --><!-- LEAD_END --></p>
+        <div class="share-bar" id="share-bar"><!-- SHARE_START --><!-- SHARE_END --></div>
+      </header>
+
+      <div class="content" id="content">
+        <!-- ARTICLE_CONTENT_START -->
+        <div class="skeleton" id="skeleton" aria-hidden="true">
+          <div class="sk-line sk-w60"></div>
+          <div class="sk-line sk-w90"></div>
+          <div class="sk-line sk-w80"></div>
+          <div class="sk-line sk-w70"></div>
+          <div class="sk-block"></div>
+          <div class="sk-line sk-w90"></div>
+          <div class="sk-line sk-w60"></div>
+          <div class="sk-line sk-w80"></div>
+        </div>
+        <!-- ARTICLE_CONTENT_END -->
+      </div>
+
+      <footer class="footer">
+        stillbigjosh &copy; 2026 &middot; built with purpose
+      </footer>
+    </div>
+
+    <!-- ── Right-rail ToC ──────────────────────────────────────────── -->
+    <nav class="toc-rail" id="toc-rail"></nav>
+
+  </div>
+
+  <!-- ── Lightbox ──────────────────────────────────────────────── -->
+  <div class="lightbox" id="lightbox">
+    <img src="" alt="">
+    <span class="lightbox-hint">click or press esc to close</span>
+  </div>
+
+  <script type="module" src="/src/writeup.ts"></script>
+</body>
+</html>
