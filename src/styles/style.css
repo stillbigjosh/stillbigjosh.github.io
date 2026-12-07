@@ -52,18 +52,7 @@ body {
   min-height: 100vh;
   line-height: 1.6;
   overflow-x: hidden;
-  /* Blend the outer gutters smoothly into the sidebar colour.
-     Each gutter spans (100vw - app max-width) / 2 and fades from the
-     page background at the viewport edge to the sidebar colour where
-     the columns begin. Collapses to nothing once the layout fills the
-     viewport (<= 1440px). */
-  background:
-    linear-gradient(to right, var(--bg), var(--bg-alt))
-      left top / max(0px, calc((100vw - 1440px) / 2)) 100% no-repeat,
-    linear-gradient(to left, var(--bg), var(--bg-alt))
-      right top / max(0px, calc((100vw - 1440px) / 2)) 100% no-repeat,
-    var(--bg);
-  background-attachment: fixed;
+  background: var(--bg);
 }
 
 a { color: var(--accent); text-decoration: none; transition: color 0.2s; }
@@ -915,25 +904,25 @@ a.card:hover .row-action { color: var(--heading); }
 
 /* ── Simplified homepage ─────────────────────────────────────── */
 .home {
-  max-width: 1040px;
+  max-width: 880px;
   margin: 0 auto;
-  padding: 56px 24px 0;
+  padding: 48px 24px 0;
 }
 
 .home-header {
-  padding-bottom: 34px;
+  padding-bottom: 28px;
   border-bottom: 1px solid var(--border);
 }
 
 .home-profile {
   display: flex;
   align-items: flex-start;
-  gap: 26px;
+  gap: 22px;
 }
 
 .home-avatar {
-  width: 104px;
-  height: 104px;
+  width: 88px;
+  height: 88px;
   flex-shrink: 0;
   border-radius: 14px;
   border: 2px solid transparent;
@@ -967,7 +956,7 @@ a.card:hover .row-action { color: var(--heading); }
 .home-name {
   color: var(--heading);
   font-family: var(--display);
-  font-size: 40px;
+  font-size: 34px;
   font-weight: 800;
   letter-spacing: -1.5px;
   line-height: 1.05;
@@ -976,10 +965,10 @@ a.card:hover .row-action { color: var(--heading); }
 
 .home-bio {
   color: var(--muted);
-  font-size: 14.5px;
-  line-height: 1.7;
-  max-width: 680px;
-  margin-top: 12px;
+  font-size: 14px;
+  line-height: 1.68;
+  max-width: 660px;
+  margin-top: 10px;
 }
 .home-bio a { color: var(--accent); }
 
@@ -1000,7 +989,7 @@ a.card:hover .row-action { color: var(--heading); }
 .home-main { padding-bottom: 40px; }
 
 .home-intro {
-  padding: 36px 0 8px;
+  padding: 30px 0 4px;
 }
 .home-prompt {
   color: var(--dim);
@@ -1010,16 +999,16 @@ a.card:hover .row-action { color: var(--heading); }
 }
 .home-tagline {
   color: var(--text);
-  font-size: 15.5px;
-  line-height: 1.75;
-  max-width: 760px;
+  font-size: 14.5px;
+  line-height: 1.72;
+  max-width: 680px;
 }
 
 .home-section {
-  padding: 40px 0;
+  padding: 30px 0;
   border-top: 1px solid var(--border);
 }
-.home-section-head { margin-bottom: 22px; }
+.home-section-head { margin-bottom: 18px; }
 .home-kicker {
   color: var(--section-color, var(--accent));
   font-family: var(--mono);
@@ -1031,7 +1020,7 @@ a.card:hover .row-action { color: var(--heading); }
 .home-title {
   color: var(--heading);
   font-family: var(--display);
-  font-size: 24px;
+  font-size: 21px;
   font-weight: 700;
   letter-spacing: -0.5px;
 }
@@ -1039,7 +1028,7 @@ a.card:hover .row-action { color: var(--heading); }
 .home-split {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 28px 40px;
+  gap: 24px 32px;
 }
 
 .home-label {
@@ -1082,7 +1071,7 @@ a.card:hover .row-action { color: var(--heading); }
 .home-meta-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 32px 48px;
+  gap: 24px 36px;
 }
 
 .meta-list {
@@ -1094,7 +1083,7 @@ a.card:hover .row-action { color: var(--heading); }
   align-items: baseline;
   justify-content: space-between;
   gap: 16px;
-  padding: 9px 0;
+  padding: 8px 0;
   border-bottom: 1px solid var(--border);
   color: var(--text);
   font-size: 13px;
@@ -1168,3 +1157,15 @@ a.card:hover .row-action { color: var(--heading); }
   .home-title { font-size: 22px; }
   .home-footer { flex-direction: column; align-items: flex-start; gap: 10px; }
 }
+
+/* Compact cards on the simplified homepage */
+.home .grid-2 { gap: 14px; }
+.home .card {
+  padding: 15px 17px;
+  border-radius: 8px;
+}
+.home .project-name { font-size: 14.5px; }
+.home .project-type { font-size: 10.5px; }
+.home .project-desc { font-size: 12.5px; line-height: 1.55; }
+.home .project-link { font-size: 12px; }
+.home .card:hover { transform: translateY(-2px); }
