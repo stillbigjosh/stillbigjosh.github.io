@@ -1,23 +1,5 @@
 [
   {
-    "slug": "adaptix-beacon-mods",
-    "file": "writeups/adaptix-beacon-mods.md",
-    "title": "Hardening Adaptix C2 - Beacon Source Modifications",
-    "kicker": "Red Team . C2 Infrastructure . OPSEC",
-    "tags": "Adaptix C2 . OPSEC . Red Team . Static Evasion . Source Modification",
-    "lead": "Modifying the Adaptix C2 beacon agent source code to remove static detection signatures from the compiled payload. Finding what gets flagged, tracing it back to the source, and making targeted edits to change the compiled output without breaking functionality.",
-    "toc_extra": ""
-  },
-  {
-    "slug": "adaptix-cipher-mods",
-    "file": "writeups/adaptix-cipher-mods.md",
-    "title": "Custom Cipher, Hash Seed, and Structural Changes",
-    "kicker": "Red Team . Static Evasion . Source Modification",
-    "tags": "Adaptix C2 . OPSEC . Red Team . Static Evasion . Custom Cipher",
-    "lead": "Replace RC4 with a custom cipher, change the hash seed, reorder functions, add junk code, and strip exception metadata. Change what the compiled beacon looks like without changing what it does.",
-    "toc_extra": ""
-  },
-  {
     "slug": "adaptix-graph-c2",
     "file": "writeups/adaptix-graph-c2.md",
     "title": "Hardening Adaptix C2 - Cloud Dead-Drop with Azure Blob Storage",

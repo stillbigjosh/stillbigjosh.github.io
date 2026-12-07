@@ -24,14 +24,12 @@ export const series: SeriesDef[] = [
     id: "adaptix",
     title: "Hardening Adaptix C2",
     kicker: "Red Team . C2 Infrastructure . OPSEC",
-    desc: "A multi-part series on hardening an Adaptix C2 deployment for red team operations. Covers initial setup, reducing infrastructure and agent fingerprints, cloud dead-drop channels, and beacon source modifications.",
+    desc: "A multi-part series on hardening an Adaptix C2 deployment for red team operations. Covers initial setup, reducing infrastructure and agent fingerprints, and cloud dead-drop channels.",
     tags: "Adaptix C2 . Red Team . OPSEC",
     parts: [
       "adaptix-setup",
       "adaptix-hardening",
       "adaptix-graph-c2",
-      "adaptix-beacon-mods",
-      "adaptix-cipher-mods",
     ],
   },
   {
