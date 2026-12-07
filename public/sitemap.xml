@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://stillbigjosh.com/</loc></url>
+  <url><loc>https://stillbigjosh.com/series/kubernetes/</loc></url>
+  <url><loc>https://stillbigjosh.com/series/adaptix/</loc></url>
+  <url><loc>https://stillbigjosh.com/series/evasion-engineering/</loc></url>
+  <url><loc>https://stillbigjosh.com/series/ad/</loc></url>
+  <url><loc>https://stillbigjosh.com/writeup/adaptix-beacon-mods/</loc></url>
+  <url><loc>https://stillbigjosh.com/writeup/adaptix-cipher-mods/</loc></url>
+  <url><loc>https://stillbigjosh.com/writeup/adaptix-graph-c2/</loc></url>
+  <url><loc>https://stillbigjosh.com/writeup/adaptix-hardening/</loc></url>
+  <url><loc>https://stillbigjosh.com/writeup/adaptix-setup/</loc></url>
+  <url><loc>https://stillbigjosh.com/writeup/bof-vs-vm/</loc></url>
+  <url><loc>https://stillbigjosh.com/writeup/detection-scenarios/</loc></url>
+  <url><loc>https://stillbigjosh.com/writeup/goad-writeup/</loc></url>
+  <url><loc>https://stillbigjosh.com/writeup/hazybeacon-emulation/</loc></url>
+  <url><loc>https://stillbigjosh.com/writeup/kube-reaper-breakout/</loc></url>
+  <url><loc>https://stillbigjosh.com/writeup/kube-reaper-owasp/</loc></url>
+  <url><loc>https://stillbigjosh.com/writeup/loader-evasion/</loc></url>
+  <url><loc>https://stillbigjosh.com/writeup/red-team-workflow/</loc></url>
+</urlset>
