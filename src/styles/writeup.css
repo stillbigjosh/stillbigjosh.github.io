@@ -685,13 +685,15 @@
       user-select: none;
     }
     .sidebar-label::after {
-      content: '▾';
-      font-family: var(--sans);
-      font-size: 13px;
-      color: var(--accent);
+      content: '';
+      width: 7px;
+      height: 7px;
+      border-right: 1.5px solid var(--accent);
+      border-bottom: 1.5px solid var(--accent);
+      transform: rotate(45deg);
       transition: transform 0.2s ease;
     }
-    .sidebar-label.open::after { transform: rotate(180deg); }
+    .sidebar-label.open::after { transform: rotate(225deg); }
     #sidebar-nav { display: none; padding: 6px 0 2px; }
     #sidebar-nav.open { display: flex; }
     .sidebar-divider { display: none; }
@@ -706,6 +708,8 @@
     .nav-back { font-size: 12.5px; }
     .article-hero { padding: 26px 0 0; }
     .article-title { font-size: 24px; }
+    .article-meta { gap: 4px 10px; }
+    .article-meta .sep { display: none; }
     .lead { font-size: 15.5px; }
     .content p, .content ul, .content ol { font-size: 15px; }
     .content h2 { font-size: 20px; }
