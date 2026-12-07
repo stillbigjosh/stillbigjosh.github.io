@@ -1041,9 +1041,9 @@ a.card:hover .row-action { color: var(--heading); }
 }
 
 .home-cert-list {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 32px;
 }
 .home-cert {
   display: flex;
@@ -1134,13 +1134,25 @@ a.card:hover .row-action { color: var(--heading); }
 }
 .meta-social a:hover { color: var(--accent); }
 
+.home-contact {
+  padding: 24px 0;
+  border-top: 1px solid var(--border);
+}
+.home-contact-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.home-contact .meta-social { margin-top: 0; }
+
 .home-footer {
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 16px;
-  padding: 24px 0 40px;
-  border-top: 1px solid var(--border);
+  padding: 16px 0 40px;
   color: var(--dim);
   font-family: var(--mono);
   font-size: 11.5px;
@@ -1153,6 +1165,8 @@ a.card:hover .row-action { color: var(--heading); }
   .home-name { font-size: 32px; }
   .home-split,
   .home-meta-grid { grid-template-columns: 1fr; gap: 28px; }
+  .home-cert-list { grid-template-columns: 1fr; }
+  .home-contact-row { flex-direction: column; align-items: flex-start; }
   .home-section { padding: 32px 0; }
   .home-title { font-size: 22px; }
   .home-footer { flex-direction: column; align-items: flex-start; gap: 10px; }
