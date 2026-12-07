@@ -911,7 +911,6 @@ a.card:hover .row-action { color: var(--heading); }
 
 .home-header {
   padding-bottom: 28px;
-  border-bottom: 1px solid var(--border);
 }
 
 .home-profile {
@@ -1008,6 +1007,7 @@ a.card:hover .row-action { color: var(--heading); }
   padding: 30px 0;
   border-top: 1px solid var(--border);
 }
+.home-intro + .home-section { border-top: none; }
 .home-section-head { margin-bottom: 18px; }
 .home-kicker {
   color: var(--section-color, var(--accent));
