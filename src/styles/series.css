@@ -117,12 +117,21 @@
     padding: 56px 24px 0;
   }
   .series-kicker {
-    color: var(--accent);
+    background: linear-gradient(90deg, var(--accent), var(--orange), var(--accent));
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: shimmer 4s ease-in-out infinite;
     font-family: var(--mono);
     font-size: 12.5px;
     letter-spacing: 1.5px;
     text-transform: uppercase;
     margin-bottom: 16px;
+  }
+  @keyframes shimmer {
+    0%, 100% { background-position: 0% center; }
+    50% { background-position: 200% center; }
   }
   .series-title {
     color: var(--heading);
